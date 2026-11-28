@@ -15,11 +15,12 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-I'm a rising third-year Data Science major at UC Riverside with a strong interest in the convergence of theoretical CS, AI/ML, and music and language with a long-term goal of MLOps in ASP/NLP models. Come check out my work!
+I'm a rising third-year Data Science major at UC Riverside with a strong interest in the convergence of theoretical CS, AI/ML, and music and language with a long-term goal of MLOps in ASR/NLP models. Come check out my work!
 
 - 🔭 I’m currently working on
   - Raag Milan: A paired app-paper project focused on developing a rigorous algorithm for developing jod ragas (combination of two Indian classical scales)
   - Waveform: A web audio visualizer (finishing up CS100 project from Fall 25)
+  - Artist & portfolio websites
   - More to come...
  
 - 🌱 I’m currently learning
